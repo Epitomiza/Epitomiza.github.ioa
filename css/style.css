@@ -1,0 +1,140 @@
+.my_logo a img{
+    height: 60px;
+    border-radius: 50px;
+}
+.captain img{
+    height: 450px;
+}
+.cup{
+    margin-top: 80px!important;
+}
+span{
+    width: 100%;
+    height: auto;
+    font-size: 25px;
+    float: left;
+    color: #087946;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding: 20px 0;
+}
+.amaka{
+    border: 1px solid #087946!important;
+    padding: 10px 25px!important;
+    color: #087946!important;
+}
+.amaka:hover{
+    border: 1px solid #087946!important;
+    padding: 10px 25px!important;
+    color: white!important;
+    background-color: #087946!important;
+}
+.victor .ogechi img{
+    width: 25px;
+    height: 25px;
+    border-radius: 50px;
+}
+.victor .ogechi{
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 2px 2px 2px gainsboro;
+    border-radius: 3px;
+}
+.victor .ogechi h4{
+    color: #087946;
+    margin-top: 10px;
+}
+.victor {
+    padding-bottom: 40px;
+}
+.obinna img{
+    height: 250px;
+}
+.obinna:hover{
+    background-color: #087946;
+    cursor: alias;
+}
+.obinna:hover h5,
+.obinna:hover p{
+    color: white!important;
+}
+.obinna:hover a{
+    border: 1px solid white!important;
+}
+.ralph{
+    display: none!important;
+}
+.amuche:hover .ralph{
+    display: block!important;
+    background-color: #087946!important;
+    opacity: 0.7!important;
+}
+.amuche{
+    background: url(../image/hero2.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 300px!important;
+}
+.amuche:hover{
+    background: url(../image/hero2.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 300px!important;
+    animation: victor 1s linear running forwards;
+    position: relative;
+}
+.mayor{
+    padding-top: 190px;
+}
+@keyframes victor {
+    from{background-size: 800px;}
+    to{background-size: 1000px;}
+}
+.anthocrypto1 .loveth img{
+    height: 250px;
+    clip-path: polygon(0% 0%, 75% 0%, 100% 50%, 75% 100%, 0% 100%);
+}
+@media screen and (max-width:920px) {
+   .anthocrypto1 .loveth img{
+    height: 250px;
+    clip-path: polygon(0% 50%, 50% 0%, 100% 50%, 100% 100%, 0% 100%);
+} 
+}
+.anthocrypto1 .loveth a{
+    text-decoration: none!important;
+    color: inherit!important;
+}
+.ola .mma .maps{
+    height: 300px;
+    background-color:none;
+}
+.ola .mma{
+border-bottom: 3px solid #087946;
+border-top: 3px solid #087946;
+padding: 20px;
+box-shadow: 0 3px 3px 2px gainsboro;
+}
+.ola .mma h5{
+    color: #087946;
+}
+.footer ul {
+    list-style: none;
+    padding-left: 0;
+}
+.footer ul li{
+    padding: 3px 0;
+}
+.footer ul li a{
+    text-decoration: none;
+    color: inherit;
+}
+.footer ul li a:hover{
+    text-decoration: none;
+    color: #087946;
+}
+.footer h6{
+    color: #087946;
+}
